@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Fundo e cores */
+body {
+  background: #fdf6f0;
+  color: #3e2723;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #6d4c41;
+}
+
+header h2 {
+  font-size: 1.2rem;
+  color: #8d6e63;
+}
+
+header h3 {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #5d4037;
+}
+
+/* Video */
+.video {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.video video {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Listas */
+ul, ol {
+  margin: 15px 0;
+  padding-left: 40px;
+}
+
+/* Container do cardápio */
+.cardapio {
+  max-width: 500px; /* largura máxima para centralizar */
+  margin: 20px auto; /* centraliza horizontalmente */
+  padding: 20px;
+  background: #fff3e0;
+  border: 2px solid #d7ccc8;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Lista dentro do cardápio */
+.cardapio ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cardapio ul li {
+  padding: 10px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e0cfc2;
+  transition: background 0.2s;
+}
+
+.cardapio ul li:last-child {
+  border-bottom: none; /* remove linha da última */
+}
+
+.cardapio ul li::before {
+  content: "☕";
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.cardapio ul li:hover {
+  background: #ffe0b2;
+}
+
+.preparo {
+  max-width: 500px; /* largura máxima para centralizar */
+  margin: 20px auto; /* centraliza horizontalmente */
+  padding: 20px;
+  background: #fff3e0;
+  border: 2px solid #d7ccc8;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Seção de cafés */
+.cafes {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.cafes h3 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  color: #4e342e;
+}
+
+.cafes .card {
+  display: inline-block;
+  width: 200px;
+  background: #fff3e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  margin: 15px;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+.cafes .card:hover {
+  transform: scale(1.05);
+}
+
+.cafes img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cafes h4 {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #3e2723;
+}
+
+.cafes p {
+  font-size: 0.9rem;
+  color: #6d4c41;
+  margin-top: 5px;
+}
